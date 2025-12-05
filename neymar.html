@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neymar Self Service Laundry</title>
+  <meta name="description" content="Self Service Laundry Termurah Jakarta Utara & Bogor. Cuci + Kering hanya 10Rb/8Kg, 1 Jam Selesai!">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="icon" href="https://i.ibb.co.com/DH5SzYH2/neymar-laundry-logo.png" type="image/png">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .gradient-orange { background: linear-gradient(135deg, #FF5E1F 0%, #FF8C38 100%); }
+    .floating-wa { position:fixed; bottom:20px; right:20px; z-index:9999; background:#25D366; color:white; width:64px; height:64px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:36px; box-shadow:0 10px 30px rgba(37,211,102,0.5); animation:pulse 2s infinite; }
+    @keyframes pulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.12)} }
+    .card-hover { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+    .card-hover:hover { transform: translateY(-12px) scale(1.02); box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
+    /* Bubble naik pelan */
+    @keyframes floatUp {
+    0% { transform: translateY(0) scale(1); opacity: 1; }
+    100% { transform: translateY(-80px) scale(1.1); opacity: 0.3; }
+    }
+
+    /* Random delay untuk banyak bubble */
+    .bubble {
+    animation: floatUp 6s infinite ease-in-out;
+    }
+
+    /* Biar bubble beda-beda timing */
+    .b1 { animation-delay: 0s; }
+    .b2 { animation-delay: 1s; }
+    .b3 { animation-delay: 2s; }
+    .b4 { animation-delay: 3s; }
+    .b5 { animation-delay: 4s; }
+
+    /* Foam lebih soft + shadow */
+    .foam {
+    filter: drop-shadow(0 4px 10px rgba(0,0,0,0.15));
+    }
+
+    /* Bubble glossy */
+    .bubbleGlow {
+    filter: drop-shadow(0 0 12px rgba(255,255,255,0.6));
+    }
+
+  </style>
+</head>
+<body id="home" class="bg-gray-50 text-gray-900">
+
+  <!-- Floating WA -->
+  <a href="https://wa.me/6281321219799?text=Halo%20Neymar%20Laundry!%20saya%20mau%20tau%20harga%20paket%20cuci%20disini%20dong." class="floating-wa" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Header -->
+<header class="bg-white shadow-lg sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
+    
+    <!-- Logo -->
+    <a href="#home" class="flex-shrink-0">
+      <img src="https://i.ibb.co.com/DH5SzYH2/neymar-laundry-logo.png" 
+           alt="Neymar Laundry" 
+           class="h-10 sm:h-12 md:h-14">
+    </a>
+
+    <!-- Navigation Desktop -->
+    <nav class="hidden lg:flex space-x-8 text-lg font-semibold">
+      <a href="#home" class="hover:text-orange-500 transition">Home</a>
+      <a href="#layanan" class="hover:text-orange-500 transition">Layanan</a>
+      <a href="#harga" class="hover:text-orange-500 transition">Harga</a>
+      <a href="#promo" class="hover:text-orange-500 transition">Promo</a>
+      <a href="#lokasi" class="hover:text-orange-500 transition">Lokasi</a>
+    </nav>
+
+    <!-- Telepon Desktop -->
+    <a href="tel:081321219799" 
+       class="hidden lg:flex bg-blue-600 text-white px-6 py-2 rounded-full font-bold text-lg hover:bg-blue-700 shadow-md items-center transition">
+      <i class="fas fa-phone mr-2"></i>0813-2121-9799
+    </a>
+
+    <!-- Hamburger Menu Mobile -->
+    <div class="lg:hidden flex items-center">
+      <button id="menu-toggle" class="text-gray-800 focus:outline-none">
+        <i class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="lg:hidden hidden px-5 pb-4">
+    <nav class="flex flex-col space-y-3 text-base font-medium">
+      <a href="#" class="hover:text-orange-500 transition">Home</a>
+      <a href="#layanan" class="hover:text-orange-500 transition">Layanan</a>
+      <a href="#harga" class="hover:text-orange-500 transition">Harga</a>
+      <a href="#promo" class="hover:text-orange-500 transition">Promo</a>
+      <a href="#lokasi" class="hover:text-orange-500 transition">Lokasi</a>
+      <a href="tel:081321219799" class="bg-blue-600 text-white px-4 py-2 rounded-full font-bold text-center hover:bg-blue-700 transition">
+        <i class="fas fa-phone mr-2"></i>0813-2121-9799
+      </a>
+    </nav>
+  </div>
+
+  <!-- Script Toggle Menu -->
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</header>
+
+
+  <!-- HERO -->
+  <section class="gradient-orange text-white py-20 sm:py-24 md:py-32">
+  <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+    <div class="flex flex-col items-center text-center lg:items-start lg:text-left">
+        <!-- Judul Utama -->
+        <h1 class="hero-title font-extrabold leading-tight max-w-full">
+            <span data-aos="fade-down" data-aos-delay="100" class="block text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white">
+                CUCI MURAH
+            </span>
+            <span data-aos="fade-up" data-aos-delay="300" class="block text-5xl sm:text-6xl md:text-7xl lg:text-8xl">
+                <span class="text-yellow-300">10RB</span> <span class="text-white">/ 8KG</span>
+            </span>
+        </h1>
+
+        <!-- Badge 1 Jam Selesai -->
+        <p data-aos="zoom-in" data-aos-delay="700" class="hero-subtitle text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mt-6 bg-blue-700 inline-block px-6 sm:px-10 py-3 sm:py-5 rounded-full shadow-2xl transform transition-transform duration-500 hover:scale-105">
+            1 JAM SELESAI!
+        </p>
+
+        <!-- Subtitle -->
+        <p data-aos="fade-up" data-aos-delay="900"
+        class="mt-6 text-sm sm:text-base md:text-lg lg:text-lg xl:text-lg font-medium leading-relaxed max-w-full lg:max-w-4xl text-center lg:text-left">
+        Kebersihan Premium, Harga Tetap Bersahabat.
+        </p>
+
+
+        <!-- Button WhatsApp -->
+        <div class="mt-8 sm:mt-10" data-aos="fade-up" data-aos-delay="1100">
+            <a href="https://wa.me/6281321219799" class="inline-flex items-center bg-green-500 hover:bg-green-600 text-white text-lg sm:text-xl md:text-2xl font-bold px-6 sm:px-12 py-3 sm:py-6 rounded-full shadow-2xl transform hover:scale-105 transition">
+            <i class="fab fa-whatsapp text-3xl sm:text-4xl mr-3 sm:mr-4"></i> Chat Sekarang
+            </a>
+        </div>
+
+        <!-- Rating / Avatar -->
+        <div class="mt-10 flex flex-col sm:flex-row items-center gap-4 sm:gap-6 text-center sm:text-left" data-aos="fade-up" data-aos-delay="1300">
+            <div class="flex -space-x-3 sm:-space-x-4">
+            <img src="https://www.otoguard-palembang.com/wp-content/uploads/2017/07/cropped-Foto-Pria-Ganteng-Indonesia-17.jpg" class="w-10 h-10 sm:w-14 sm:h-14 rounded-full border-2 sm:border-4 border-white">
+            <img src="https://teropongistana.com/wp-content/uploads/2025/08/IMG-20250823-WA0000.jpg" class="w-10 h-10 sm:w-14 sm:h-14 rounded-full border-2 sm:border-4 border-white">
+            <img src="https://i.pinimg.com/474x/e1/21/c7/e121c7b993cb27a8c52cee68346b091e.jpg" class="w-10 h-10 sm:w-14 sm:h-14 rounded-full border-2 sm:border-4 border-white">
+            <img src="https://i.pinimg.com/474x/08/c0/e5/08c0e5bd2ec54224c122ffd2333133f2.jpg" class="w-10 h-10 sm:w-14 sm:h-14 rounded-full border-2 sm:border-4 border-white">
+            </div>
+            <div>
+            <p class="text-xl sm:text-2xl md:text-3xl font-extrabold text-yellow-300">4.9 ★★★★★</p>
+            <p class="text-sm sm:text-base md:text-lg font-medium">10.000+ Pelanggan Puas</p>
+            </div>
+        </div>
+        </div>
+
+
+    
+    <!-- Image -->
+    <div class="flex justify-center" data-aos="zoom-in" data-aos-delay="1500">
+        <!-- ANIMATED SPLASH + FOAM + REALISTIC BUBBLES -->
+        <svg 
+            class="absolute inset-0 w-full h-full -z-10 overflow-visible"
+            viewBox="0 0 1600 900"
+            preserveAspectRatio="xMidYMid meet"
+            xmlns="http://www.w3.org/2000/svg">
+
+            <!-- SPLASH BASE -->
+            <path 
+                d="M800 160 C950 150 1090 250 1200 340 C1310 430 1450 460 1500 540 C1550 620 1500 750 1370 800 C1240 850 1100 810 980 830 C860 850 740 910 620 880 C500 850 450 760 370 720 C290 680 160 700 100 630 C40 560 60 470 150 400 C240 330 340 350 420 300 C500 250 580 200 700 170 C750 160 760 155 800 160 Z"
+                fill="#2EB8FF"
+                opacity="0.92"
+            />
+
+            <!-- SPLASH INNER -->
+            <path 
+                d="M820 250 C900 240 1000 300 1100 380 C1200 460 1280 480 1340 540 C1400 600 1380 680 1280 720 C1180 760 1060 740 970 750 C880 760 780 810 680 790 C580 770 520 690 450 650 C380 610 280 630 230 580 C180 530 190 470 250 420 C310 370 390 380 470 330 C550 280 650 250 750 240 C780 235 800 240 820 250 Z"
+                fill="#7FE6FF"
+                opacity="0.55"
+            />
+
+            <!-- PUFFY FOAM (WITH SHADOW) -->
+            <g class="foam" opacity="0.92" fill="#FFFFFF">
+                <circle cx="380" cy="520" r="70"/>
+                <circle cx="450" cy="550" r="60"/>
+                <circle cx="530" cy="530" r="55"/>
+                <circle cx="600" cy="560" r="68"/>
+                <circle cx="680" cy="520" r="60"/>
+
+                <circle cx="1050" cy="560" r="72"/>
+                <circle cx="1130" cy="590" r="63"/>
+                <circle cx="1200" cy="550" r="58"/>
+                <circle cx="1280" cy="580" r="70"/>
+            </g>
+
+            <!-- PUFFY FOAM (WITH SHADOW) -->
+            <g class="foam" opacity="0.92" fill="#FFFFFF">
+                <circle cx="680" cy="950" r="70"/>
+                <circle cx="750" cy="980" r="60"/>
+                <circle cx="830" cy="960" r="55"/>
+                <circle cx="900" cy="990" r="68"/>
+                <circle cx="980" cy="950" r="60"/>
+            </g>
+
+            <!-- BUBBLE GRADIENTS -->
+            <defs>
+                <radialGradient id="bubbleGlowGrad" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="white" stop-opacity="0.95"/>
+                    <stop offset="50%" stop-color="#B8F1FF" stop-opacity="0.5"/>
+                    <stop offset="100%" stop-color="#6EDBFF" stop-opacity="0.15"/>
+                </radialGradient>
+
+                <radialGradient id="bubbleHighlightGrad" cx="30%" cy="30%" r="30%">
+                    <stop offset="0%" stop-color="white" stop-opacity="0.9"/>
+                    <stop offset="100%" stop-color="white" stop-opacity="0"/>
+                </radialGradient>
+            </defs>
+
+            <!-- ANIMATED REALISTIC BUBBLES -->
+            <g>
+
+                <!-- Big bubbles -->
+                <g class="bubble bubbleGlow b1">
+                    <circle cx="260" cy="300" r="45" fill="url(#bubbleGlowGrad)" />
+                    <circle cx="245" cy="285" r="12" fill="url(#bubbleHighlightGrad)" />
+                </g>
+
+                <g class="bubble bubbleGlow b2">
+                    <circle cx="1280" cy="360" r="48" fill="url(#bubbleGlowGrad)" />
+                    <circle cx="1265" cy="345" r="14" fill="url(#bubbleHighlightGrad)" />
+                </g>
+
+                <g class="bubble bubbleGlow b3">
+                    <circle cx="980" cy="230" r="42" fill="url(#bubbleGlowGrad)" />
+                    <circle cx="965" cy="215" r="10" fill="url(#bubbleHighlightGrad)" />
+                </g>
+
+                <g class="bubble bubbleGlow b4">
+                    <circle cx="480" cy="800" r="44" fill="url(#bubbleGlowGrad)" />
+                    <circle cx="465" cy="785" r="12" fill="url(#bubbleHighlightGrad)" />
+                </g>
+
+                <!-- Small bubbles -->
+                <g class="bubble bubbleGlow b5">
+                    <circle cx="240" cy="760" r="18" fill="url(#bubbleGlowGrad)" />
+                </g>
+
+                <g class="bubble bubbleGlow b2">
+                    <circle cx="1360" cy="500" r="20" fill="url(#bubbleGlowGrad)" />
+                </g>
+
+                <g class="bubble bubbleGlow b3">
+                    <circle cx="900" cy="150" r="16" fill="url(#bubbleGlowGrad)" />
+                </g>
+
+                <g class="bubble bubbleGlow b4">
+                    <circle cx="640" cy="240" r="17" fill="url(#bubbleGlowGrad)" />
+                </g>
+
+                <g class="bubble bubbleGlow b1">
+                    <circle cx="1180" cy="780" r="22" fill="url(#bubbleGlowGrad)" />
+                </g>
+
+                <g class="bubble bubbleGlow b2">
+                    <circle cx="340" cy="200" r="20" fill="url(#bubbleGlowGrad)" />
+                </g>
+
+            </g>
+
+        </svg>
+
+      <img src="https://i.ibb.co.com/DH5SzYH2/neymar-laundry-logo.png" alt="Neymar Laundry" class="w-full max-w-xs sm:max-w-md md:max-w-lg">
+    </div>
+  </div>
+</section>
+
+<!-- Kelebihan / USP -->
+<section id="kelebihan" class="py-16 sm:py-20 md:py-28 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-5 text-center">
+    <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold mb-12 sm:mb-16" data-aos="fade-up">
+      Kenapa Pilih Neymar Laundry?
+    </h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 md:gap-10">
+
+      <!-- Mesin Canggih -->
+      <div class="card-hover bg-gradient-to-br from-blue-500 to-blue-600 text-white p-6 sm:p-8 md:p-10 rounded-3xl shadow-xl" data-aos="flip-left">
+        <h3 class="text-xl sm:text-2xl md:text-3xl font-bold mb-4">Mesin Lebih Canggih</h3>
+        <p>
+          Teknologi generasi terbaru dengan putaran stabil & kontrol suhu presisi. 
+          Cucian lebih aman, tidak mudah rusak, dan warna tetap terjaga.
+        </p>
+      </div>
+
+      <!-- Hasil Lebih Bersih -->
+      <div class="card-hover bg-gradient-to-br from-green-500 to-emerald-600 text-white p-6 sm:p-8 md:p-10 rounded-3xl shadow-xl" data-aos="flip-left" data-aos-delay="100">
+        <h3 class="text-xl sm:text-2xl md:text-3xl font-bold mb-4">Hasil Lebih Bersih</h3>
+        <p>
+          Sistem pencucian multi-agitasi mampu mengangkat noda hingga ke serat terdalam. 
+          Ideal untuk pakaian harian, kerja, hingga bahan sensitif.
+        </p>
+      </div>
+
+      <!-- Wangi Lebih Segar -->
+      <div class="card-hover bg-gradient-to-br from-orange-500 to-red-500 text-white p-6 sm:p-8 md:p-10 rounded-3xl shadow-xl" data-aos="flip-left" data-aos-delay="200">
+        <h3 class="text-xl sm:text-2xl md:text-3xl font-bold mb-4">Wangi Lebih Segar</h3>
+        <p>
+          Menggunakan pewangi premium long-lasting yang meresap lembut ke kain. 
+          Aroma tetap segar meskipun disimpan berhari-hari.
+        </p>
+      </div>
+
+      <!-- Kering Maksimal -->
+      <div class="card-hover bg-gradient-to-br from-purple-500 to-pink-500 text-white p-6 sm:p-8 md:p-10 rounded-3xl shadow-xl" data-aos="flip-left" data-aos-delay="300">
+        <h3 class="text-xl sm:text-2xl md:text-3xl font-bold mb-4">Kering Lebih Maksimal</h3>
+        <p>
+          Teknologi high-heat circulation membuat pakaian kering merata. 
+          Siap lipat tanpa bau lembab atau apek.
+        </p>
+      </div>
+
+      <!-- Proses Cepat -->
+      <div class="card-hover bg-gradient-to-br from-yellow-400 to-orange-400 text-white p-6 sm:p-8 md:p-10 rounded-3xl shadow-xl" data-aos="flip-left" data-aos-delay="400">
+        <h3 class="text-xl sm:text-2xl md:text-3xl font-bold mb-4">Proses Lebih Cepat</h3>
+        <p>
+          Dengan mesin industrial, proses cuci + kering hanya 60 menit. 
+          Hemat waktu tanpa mengorbankan kualitas hasil.
+        </p>
+      </div>
+
+      <!-- Harga Terjangkau -->
+      <div class="card-hover bg-gradient-to-br from-blue-400 to-blue-500 text-white p-6 sm:p-8 md:p-10 rounded-3xl shadow-xl" data-aos="flip-left" data-aos-delay="500">
+        <h3 class="text-xl sm:text-2xl md:text-3xl font-bold mb-4">Harga Paling Terjangkau</h3>
+        <p>
+          Harga terbaik dengan kualitas premium. Cocok untuk mahasiswa, keluarga, 
+          kos-kosan, hingga pekerja kantoran.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section id="layanan" class="py-16 sm:py-20 md:py-28 gradient-orange text-white">
+  <div class="max-w-7xl mx-auto px-5 text-center">
+    <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold mb-12 sm:mb-16" data-aos="fade-up">
+      Layanan Kami
+    </h2>
+    <p class="text-lg sm:text-xl md:text-2xl mb-10" data-aos="fade-up" data-aos-delay="100">
+      Semua dicuci menggunakan mesin industrial dengan standar kebersihan tinggi.
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 sm:gap-8 md:gap-10">
+
+      <!-- Card Template -->
+      <div class="bg-white rounded-3xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-2xl" data-aos="zoom-in">
+        <div class="w-full h-40 flex items-center justify-center bg-gray-100">
+          <img src="https://cdn-icons-png.freepik.com/256/15154/15154459.png" alt="Pakaian Harian" class="max-h-32 object-contain">
+        </div>
+        <div class="p-6 text-center">
+          <p class="font-semibold text-lg text-gray-800">Pakaian Harian</p>
+          <p class="text-gray-500 text-sm mt-1">
+            Layanan cuci harian menggunakan mesin industrial untuk hasil higienis dan pakaian tetap awet.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-2xl" data-aos="zoom-in" data-aos-delay="50">
+        <div class="w-full h-40 flex items-center justify-center bg-gray-100">
+          <img src="https://cdn-icons-png.flaticon.com/512/3837/3837739.png" alt="Bed Cover" class="max-h-32 object-contain">
+        </div>
+        <div class="p-6 text-center">
+          <p class="font-semibold text-lg text-gray-800">Bed Cover</p>
+          <p class="text-gray-500 text-sm mt-1">
+            Cuci bed cover dengan mesin khusus, menjaga warna tetap cerah dan kain tetap lembut.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-2xl" data-aos="zoom-in" data-aos-delay="100">
+        <div class="w-full h-40 flex items-center justify-center bg-gray-100">
+          <img src="https://cdn-icons-png.flaticon.com/512/1066/1066995.png" alt="Gorden" class="max-h-32 object-contain">
+        </div>
+        <div class="p-6 text-center">
+          <p class="font-semibold text-lg text-gray-800">Gorden</p>
+          <p class="text-gray-500 text-sm mt-1">
+            Pembersihan gorden profesional, menghilangkan debu dan noda tanpa merusak kain.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-2xl" data-aos="zoom-in" data-aos-delay="150">
+        <div class="w-full h-40 flex items-center justify-center bg-gray-100">
+          <img src="https://cdn-icons-png.flaticon.com/512/190/190222.png" alt="Boneka" class="max-h-32 object-contain">
+        </div>
+        <div class="p-6 text-center">
+          <p class="font-semibold text-lg text-gray-800">Boneka</p>
+          <p class="text-gray-500 text-sm mt-1">
+            Layanan cuci boneka anak dengan bahan aman, menjaga bentuk dan kelembutan.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-2xl" data-aos="zoom-in" data-aos-delay="200">
+        <div class="w-full h-40 flex items-center justify-center bg-gray-100">
+          <img src="https://cdn-icons-png.freepik.com/256/13487/13487784.png" alt="Selimut" class="max-h-32 object-contain">
+        </div>
+        <div class="p-6 text-center">
+          <p class="font-semibold text-lg text-gray-800">Selimut</p>
+          <p class="text-gray-500 text-sm mt-1">
+            Cuci selimut besar dan tebal secara menyeluruh, menjaga kehangatan dan kebersihan.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-2xl" data-aos="zoom-in" data-aos-delay="250">
+        <div class="w-full h-40 flex items-center justify-center bg-gray-100">
+          <img src="https://cdn-icons-png.flaticon.com/512/18302/18302729.png" alt="Sprei" class="max-h-32 object-contain">
+        </div>
+        <div class="p-6 text-center">
+          <p class="font-semibold text-lg text-gray-800">Sprei</p>
+          <p class="text-gray-500 text-sm mt-1">
+            Layanan cuci sprei profesional untuk kenyamanan tidur tanpa iritasi kulit.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-2xl" data-aos="zoom-in" data-aos-delay="300">
+        <div class="w-full h-40 flex items-center justify-center bg-gray-100">
+          <img src="https://cdn-icons-png.freepik.com/512/4814/4814005.png" alt="Sejadah" class="max-h-32 object-contain">
+        </div>
+        <div class="p-6 text-center">
+          <p class="font-semibold text-lg text-gray-800">Sejadah</p>
+          <p class="text-gray-500 text-sm mt-1">
+            Pembersihan sejadah dengan bahan aman, menjaga higienitas dan ketahanan kain.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-2xl" data-aos="zoom-in" data-aos-delay="350">
+        <div class="w-full h-40 flex items-center justify-center bg-gray-100">
+          <img src="https://cdn-icons-png.freepik.com/512/5479/5479005.png" alt="Sepatu" class="max-h-32 object-contain">
+        </div>
+        <div class="p-6 text-center">
+          <p class="font-semibold text-lg text-gray-800">Sepatu</p>
+          <p class="text-gray-500 text-sm mt-1">
+            Layanan cuci sepatu lengkap, menghilangkan noda dan bau tanpa merusak material.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-2xl" data-aos="zoom-in" data-aos-delay="400">
+        <div class="w-full h-40 flex items-center justify-center bg-gray-100">
+          <img src="https://png.pngtree.com/png-clipart/20230202/ourmid/pngtree-blue-bag-cartoon-illustration-png-image_6582613.png" alt="Tas" class="max-h-32 object-contain">
+        </div>
+        <div class="p-6 text-center">
+          <p class="font-semibold text-lg text-gray-800">Tas</p>
+          <p class="text-gray-500 text-sm mt-1">
+            Pembersihan tas berbahan kain atau kulit, menjaga bentuk dan kualitas bahan.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-2xl" data-aos="zoom-in" data-aos-delay="450">
+        <div class="w-full h-40 flex items-center justify-center bg-gray-100">
+          <img src="https://png.pngtree.com/png-vector/20220525/ourmid/pngtree-pink-pillowillustrationvector-on-white-background-soft-home-background-vector-png-image_30498978.png" alt="Bantal" class="max-h-32 object-contain">
+        </div>
+        <div class="p-6 text-center">
+          <p class="font-semibold text-lg text-gray-800">Bantal</p>
+          <p class="text-gray-500 text-sm mt-1">
+            Cuci bantal dengan mesin khusus untuk kebersihan maksimal dan bentuk tetap nyaman.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-2xl" data-aos="zoom-in" data-aos-delay="500">
+        <div class="w-full h-40 flex items-center justify-center bg-gray-100">
+          <img src="https://png.pngtree.com/png-vector/20230817/ourmid/pngtree-leather-jacket-vector-illustration-for-fashion-design-and-clothing-design-concept-png-image_7020711.png" alt="Jaket Kulit" class="max-h-32 object-contain">
+        </div>
+        <div class="p-6 text-center">
+          <p class="font-semibold text-lg text-gray-800">Jaket Kulit</p>
+          <p class="text-gray-500 text-sm mt-1">
+            Perawatan jaket kulit profesional untuk menjaga kilap, kelembutan, dan ketahanan kulit.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-2xl" data-aos="zoom-in" data-aos-delay="550">
+        <div class="w-full h-40 flex items-center justify-center bg-gray-100">
+          <img src="https://static.vecteezy.com/system/resources/previews/038/567/238/non_2x/ai-generated-isolated-stack-of-colorful-luggage-cute-cartoon-illustration-on-transparent-background-graphic-design-element-for-travel-activities-png.png" alt="Koper" class="max-h-32 object-contain">
+        </div>
+        <div class="p-6 text-center">
+          <p class="font-semibold text-lg text-gray-800">Koper</p>
+          <p class="text-gray-500 text-sm mt-1">
+            Layanan pembersihan koper untuk menjaga kebersihan, ketahanan, dan siap pakai kapan saja.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- Proses Cuci Super Cepat -->
+<section id="proses-cuci" class="py-16 sm:py-20 md:py-28 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-5 text-center">
+    <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold mb-12 sm:mb-16" data-aos="fade-up">
+      Proses Cuci Super Cepat
+    </h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 md:gap-10">
+
+      <!-- Step 1 -->
+      <div class="group bg-gradient-to-br from-blue-500 via-blue-600 to-blue-700 text-white p-8 rounded-3xl shadow-xl transform transition-all hover:scale-105 hover:shadow-2xl" data-aos="fade-up">
+        <div class="flex flex-col items-center">
+          <img src="https://cdn-icons-png.freepik.com/512/769/769656.png" class="w-20 mb-4 transition-transform group-hover:scale-110" />
+          <div class="text-5xl font-extrabold mb-3">1</div>
+          <h3 class="text-2xl font-bold mb-3">Masukkan Pakaian ke Mesin</h3>
+          <p class="text-sm sm:text-base opacity-90 leading-relaxed">
+            Kamu cukup memasukkan pakaian ke mesin laundry kami.  
+            Tanpa perlu memilah, mesin akan otomatis mendeteksi beban cucian dan menyesuaikan durasi serta putaran.
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="group bg-gradient-to-br from-orange-400 via-orange-500 to-red-500 text-white p-8 rounded-3xl shadow-xl transform transition-all hover:scale-105 hover:shadow-2xl" data-aos="fade-up" data-aos-delay="200">
+        <div class="flex flex-col items-center">
+          <img src="https://cdn-icons-png.flaticon.com/512/17918/17918711.png" class="w-20 mb-4 transition-transform group-hover:scale-110" />
+          <div class="text-5xl font-extrabold mb-3">2</div>
+          <h3 class="text-2xl font-bold mb-3">Tunggu ±60 Menit</h3>
+          <p class="text-sm sm:text-base opacity-90 leading-relaxed">
+            Mesin berteknologi otomatis kami akan mencuci, membilas,  
+            hingga mengeringkan pakaian kamu hanya dalam ±60 menit.  
+            Proses cepat, efisien, dan tetap menjaga kualitas bahan.
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="group bg-gradient-to-br from-emerald-400 via-emerald-500 to-green-600 text-white p-8 rounded-3xl shadow-xl transform transition-all hover:scale-105 hover:shadow-2xl" data-aos="fade-up" data-aos-delay="400">
+        <div class="flex flex-col items-center">
+          <img src="https://cdn-icons-png.freepik.com/512/4537/4537286.png" class="w-20 mb-4 transition-transform group-hover:scale-110" />
+          <div class="text-5xl font-extrabold mb-3">3</div>
+          <h3 class="text-2xl font-bold mb-3">Pakaian Siap Dibawa Pulang</h3>
+          <p class="text-sm sm:text-base opacity-90 leading-relaxed">
+            Pakaian keluar dalam kondisi bersih, wangi, sangat kering,  
+            dan aman dipakai langsung. Tidak perlu menjemur atau menunggu lama lagi.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+/* Smooth Detail Animation */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeUp {
+  animation: fadeUp .6s ease-out forwards;
+}
+</style>
+
+
+<!-- Harga Lengkap -->
+<section id="harga" class="py-16 sm:py-20 md:py-28 gradient-orange text-white">
+  <div class="max-w-7xl mx-auto px-5 text-center">
+    <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold mb-12 sm:mb-16" data-aos="fade-up">
+      Harga Lengkap
+    </h2>
+
+    <!-- CUCI MURAH – SELF SERVICE -->
+    <h3 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-6 text-center inline-block px-6 py-2 rounded-full bg-gradient-to-r from-blue-500 to-blue-700 text-white shadow-md"
+        data-aos="fade-up" data-aos-delay="100">
+        CUCI MURAH – SELF SERVICE
+    </h3>
+
+    <div class="overflow-x-auto mb-12" data-aos="fade-up" data-aos-delay="200">
+      <table class="min-w-full bg-white rounded-3xl shadow-xl overflow-hidden">
+        <thead class="bg-blue-600 text-white">
+          <tr>
+            <th class="py-4 px-6">Layanan</th>
+            <th class="py-4 px-6">Harga</th>
+            <th class="py-4 px-6">Maksimal</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-200 text-gray-800">
+          <tr class="hover:bg-gray-50 transition">
+            <td class="py-4 px-6">Cuci + Kering <span class="bg-blue-600 text-white text-xs font-semibold px-3 py-1 rounded-full">Best Seller</span></td>
+            <td class="py-4 px-6">Rp20.000</td>
+            <td class="py-4 px-6">8 Kg</td>
+          </tr>
+          <tr class="hover:bg-gray-50 transition">
+            <td class="py-4 px-6">Cuci Saja</td>
+            <td class="py-4 px-6">Rp10.000</td>
+            <td class="py-4 px-6">8 Kg</td>
+          </tr>
+          <tr class="hover:bg-gray-50 transition">
+            <td class="py-4 px-6">Kering Saja</td>
+            <td class="py-4 px-6">Rp10.000</td>
+            <td class="py-4 px-6">8 Kg</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- CUCI KILOAN + SETRIKA -->
+    <h3 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-6 text-center inline-block px-6 py-2 rounded-full bg-gradient-to-r from-green-400 to-green-600 text-white shadow-md"
+        data-aos="fade-up" data-aos-delay="300">
+        CUCI KILOAN + SETRIKA
+    </h3>
+
+    <div class="overflow-x-auto mb-12" data-aos="fade-up" data-aos-delay="400">
+      <table class="min-w-full bg-white rounded-3xl shadow-xl overflow-hidden">
+        <thead class="bg-green-600 text-white">
+          <tr>
+            <th class="py-4 px-6">Layanan</th>
+            <th class="py-4 px-6">Harga</th>
+            <th class="py-4 px-6">Minimal</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-200 text-gray-800">
+          <tr class="hover:bg-gray-50 transition">
+            <td class="py-4 px-6">Cuci Kiloan</td>
+            <td class="py-4 px-6">Rp6.000 / Kg</td>
+            <td class="py-4 px-6">Min 3 Kg</td>
+          </tr>
+          <tr class="hover:bg-gray-50 transition">
+            <td class="py-4 px-6">Setrika Kiloan <span class="bg-green-600 text-white text-xs font-semibold px-3 py-1 rounded-full">Best Seller</span></td>
+            <td class="py-4 px-6">Rp5.000 / Kg</td>
+            <td class="py-4 px-6">Min 3 Kg</td>
+          </tr>
+          <tr class="hover:bg-gray-50 transition">
+            <td class="py-4 px-6">Cuci Kiloan Express</td>
+            <td class="py-4 px-6">Rp10.000 / Kg</td>
+            <td class="py-4 px-6">Min 3 Kg</td>
+          </tr>
+          <tr class="hover:bg-gray-50 transition">
+            <td class="py-4 px-6">Setrika Express</td>
+            <td class="py-4 px-6">Rp7.000 / Kg</td>
+            <td class="py-4 px-6">Min 3 Kg</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-5 text-center">
+    <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-12 text-center inline-block px-6 py-2 rounded-full bg-gradient-to-r from-purple-500 to-purple-700 text-white shadow-md"
+        data-aos="fade-up">
+        Item Satuan
+    </h2>
+
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+
+    <!-- Bed Cover Sedang -->
+    <div class="bg-white rounded-3xl shadow-md hover:shadow-xl transform hover:scale-105 transition p-6 flex flex-col justify-between text-center" data-aos="fade-up">
+      <div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Bed Cover Sedang</h4>
+        <p class="text-purple-600 font-extrabold text-2xl mb-2">Rp20.000</p>
+        <p class="text-gray-500 text-sm mb-6">Pencucian lembut dengan mesin industrial agar lebih awet & wangi.</p>
+      </div>
+      <a href="https://wa.me/6281321219799?text=Halo%20saya%20ingin%20mencuci%20Bed%20Cover%20Sedang"
+         target="_blank"
+         class="mt-auto inline-block bg-purple-600 text-white font-semibold px-5 py-2 rounded-xl hover:bg-purple-700 transition">
+        Cuci Sekarang
+      </a>
+    </div>
+
+    <!-- Bed Cover Jumbo -->
+    <div class="bg-white rounded-3xl shadow-md hover:shadow-xl transform hover:scale-105 transition p-6 flex flex-col justify-between text-center" data-aos="fade-up" data-aos-delay="50">
+      <div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Bed Cover Jumbo</h4>
+        <p class="text-purple-600 font-extrabold text-2xl mb-2">Rp25.000</p>
+        <p class="text-gray-500 text-sm mb-6">Pencucian menyeluruh menjaga warna tetap cerah & bersih.</p>
+      </div>
+      <a href="https://wa.me/6281321219799?text=Halo%20saya%20ingin%20mencuci%20Bed%20Cover%20Jumbo"
+         target="_blank"
+         class="mt-auto inline-block bg-purple-600 text-white font-semibold px-5 py-2 rounded-xl hover:bg-purple-700 transition">
+        Cuci Sekarang
+      </a>
+    </div>
+
+    <!-- Selimut -->
+    <div class="bg-white rounded-3xl shadow-md hover:shadow-xl transform hover:scale-105 transition p-6 flex flex-col justify-between text-center" data-aos="fade-up" data-aos-delay="100">
+      <div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Selimut</h4>
+        <p class="text-purple-600 font-extrabold text-2xl mb-2">Rp15.000</p>
+        <p class="text-gray-500 text-sm mb-6">Pencucian higienis yang membuat selimut kembali lembut & wangi.</p>
+      </div>
+      <a href="https://wa.me/6281321219799?text=Halo%20saya%20ingin%20mencuci%20Selimut"
+         target="_blank"
+         class="mt-auto inline-block bg-purple-600 text-white font-semibold px-5 py-2 rounded-xl hover:bg-purple-700 transition">
+        Cuci Sekarang
+      </a>
+    </div>
+
+    <!-- Selimut Jumbo -->
+    <div class="bg-white rounded-3xl shadow-md hover:shadow-xl transform hover:scale-105 transition p-6 flex flex-col justify-between text-center" data-aos="fade-up" data-aos-delay="150">
+      <div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Selimut Jumbo</h4>
+        <p class="text-purple-600 font-extrabold text-2xl mb-2">Rp35.000</p>
+        <p class="text-gray-500 text-sm mb-6">Cucian maksimal untuk selimut tebal agar kembali bersih & nyaman.</p>
+      </div>
+      <a href="https://wa.me/6281321219799?text=Halo%20saya%20ingin%20mencuci%20Selimut%20Jumbo"
+         target="_blank"
+         class="mt-auto inline-block bg-purple-600 text-white font-semibold px-5 py-2 rounded-xl hover:bg-purple-700 transition">
+        Cuci Sekarang
+      </a>
+    </div>
+
+    <!-- Sepatu Non Putih -->
+    <div class="bg-white rounded-3xl shadow-md hover:shadow-xl transform hover:scale-105 transition p-6 flex flex-col justify-between text-center" data-aos="fade-up" data-aos-delay="200">
+      <div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Sepatu Non Putih</h4>
+        <p class="text-purple-600 font-extrabold text-2xl mb-2">Rp35.000</p>
+        <p class="text-gray-500 text-sm mb-6">Pembersihan aman untuk bahan canvas, kulit, suede & lainnya.</p>
+      </div>
+      <a href="https://wa.me/6281321219799?text=Halo%20saya%20ingin%20mencuci%20Sepatu%20Non%20Putih"
+         target="_blank"
+         class="mt-auto inline-block bg-purple-600 text-white font-semibold px-5 py-2 rounded-xl hover:bg-purple-700 transition">
+        Cuci Sekarang
+      </a>
+    </div>
+
+    <!-- Sepatu Putih -->
+    <div class="bg-white rounded-3xl shadow-md hover:shadow-xl transform hover:scale-105 transition p-6 flex flex-col justify-between text-center relative" data-aos="fade-up" data-aos-delay="250">
+      <span class="absolute -top-3 right-4 bg-purple-600 text-white text-xs font-semibold px-3 py-1 rounded-full">Best Seller</span>
+      <div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Sepatu Putih</h4>
+        <p class="text-purple-600 font-extrabold text-2xl mb-2">Rp40.000</p>
+        <p class="text-gray-500 text-sm mb-6">Pembersihan detail agar warna putih tetap cerah & tidak menguning.</p>
+      </div>
+      <a href="https://wa.me/6281321219799?text=Halo%20saya%20ingin%20mencuci%20Sepatu%20Putih"
+         target="_blank"
+         class="mt-auto inline-block bg-purple-600 text-white font-semibold px-5 py-2 rounded-xl hover:bg-purple-700 transition">
+        Cuci Sekarang
+      </a>
+    </div>
+
+    <!-- Sepatu Suede -->
+    <div class="bg-white rounded-3xl shadow-md hover:shadow-xl transform hover:scale-105 transition p-6 flex flex-col justify-between text-center" data-aos="fade-up" data-aos-delay="300">
+      <div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Sepatu Suede</h4>
+        <p class="text-purple-600 font-extrabold text-2xl mb-2">Rp50.000</p>
+        <p class="text-gray-500 text-sm mb-6">Pembersihan aman untuk suede tanpa merusak tekstur halusnya.</p>
+      </div>
+      <a href="https://wa.me/6281321219799?text=Halo%20saya%20ingin%20mencuci%20Sepatu%20Suede"
+         target="_blank"
+         class="mt-auto inline-block bg-purple-600 text-white font-semibold px-5 py-2 rounded-xl hover:bg-purple-700 transition">
+        Cuci Sekarang
+      </a>
+    </div>
+
+    <!-- Sepatu Kulit -->
+    <div class="bg-white rounded-3xl shadow-md hover:shadow-xl transform hover:scale-105 transition p-6 flex flex-col justify-between text-center" data-aos="fade-up" data-aos-delay="350">
+      <div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Sepatu Kulit</h4>
+        <p class="text-purple-600 font-extrabold text-2xl mb-2">Rp40.000</p>
+        <p class="text-gray-500 text-sm mb-6">Perawatan kulit premium untuk menjaga kilau & keawetan bahan.</p>
+      </div>
+      <a href="https://wa.me/6281321219799?text=Halo%20saya%20ingin%20mencuci%20Sepatu%20Kulit"
+         target="_blank"
+         class="mt-auto inline-block bg-purple-600 text-white font-semibold px-5 py-2 rounded-xl hover:bg-purple-700 transition">
+        Cuci Sekarang
+      </a>
+    </div>
+
+    <!-- Repaint Sepatu -->
+    <div class="bg-white rounded-3xl shadow-md hover:shadow-xl transform hover:scale-105 transition p-6 flex flex-col justify-between text-center" data-aos="fade-up" data-aos-delay="400">
+      <div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Repaint Sepatu</h4>
+        <p class="text-purple-600 font-extrabold text-2xl mb-2">Rp75.000</p>
+        <p class="text-gray-500 text-sm mb-6">Restorasi warna sepatu agar kembali segar & terlihat baru.</p>
+      </div>
+      <a href="https://wa.me/6281321219799?text=Halo%20saya%20ingin%20Repaint%20Sepatu"
+         target="_blank"
+         class="mt-auto inline-block bg-purple-600 text-white font-semibold px-5 py-2 rounded-xl hover:bg-purple-700 transition">
+        Cuci Sekarang
+      </a>
+    </div>
+
+    <!-- Repair Reglue -->
+    <div class="bg-white rounded-3xl shadow-md hover:shadow-xl transform hover:scale-105 transition p-6 flex flex-col justify-between text-center relative" data-aos="fade-up" data-aos-delay="450">
+      <span class="absolute -top-3 right-4 bg-indigo-600 text-white text-xs font-semibold px-3 py-1 rounded-full">Express</span>
+      <div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Repair Reglue</h4>
+        <p class="text-purple-600 font-extrabold text-2xl mb-2">Rp15.000</p>
+        <p class="text-gray-500 text-sm mb-6">Perbaikan lem ringan agar sepatu kembali nyaman digunakan.</p>
+      </div>
+      <a href="https://wa.me/6281321219799?text=Halo%20saya%20ingin%20Repair%20Reglue"
+         target="_blank"
+         class="mt-auto inline-block bg-purple-600 text-white font-semibold px-5 py-2 rounded-xl hover:bg-purple-700 transition">
+        Cuci Sekarang
+      </a>
+    </div>
+
+    <!-- Tas -->
+    <div class="bg-white rounded-3xl shadow-md hover:shadow-xl transform hover:scale-105 transition p-6 flex flex-col justify-between text-center relative" data-aos="fade-up" data-aos-delay="500">
+      <span class="absolute -top-3 right-4 bg-purple-600 text-white text-xs font-semibold px-3 py-1 rounded-full">Best Seller</span>
+      <div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Tas</h4>
+        <p class="text-purple-600 font-extrabold text-2xl mb-2">Rp35.000</p>
+        <p class="text-gray-500 text-sm mb-6">Pembersihan tas kain agar tetap rapi, bersih & nyaman dipakai.</p>
+      </div>
+      <a href="https://wa.me/6281321219799?text=Halo%20saya%20ingin%20mencuci%20Tas"
+         target="_blank"
+         class="mt-auto inline-block bg-purple-600 text-white font-semibold px-5 py-2 rounded-xl hover:bg-purple-700 transition">
+        Cuci Sekarang
+      </a>
+    </div>
+
+    <!-- Tas Kulit -->
+    <div class="bg-white rounded-3xl shadow-md hover:shadow-xl transform hover:scale-105 transition p-6 flex flex-col justify-between text-center" data-aos="fade-up" data-aos-delay="550">
+      <div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Tas Kulit</h4>
+        <p class="text-purple-600 font-extrabold text-2xl mb-2">Rp50.000</p>
+        <p class="text-gray-500 text-sm mb-6">Perawatan kulit premium untuk menjaga tekstur & keawetan tas.</p>
+      </div>
+      <a href="https://wa.me/6281321219799?text=Halo%20saya%20ingin%20mencuci%20Tas%20Kulit"
+         target="_blank"
+         class="mt-auto inline-block bg-purple-600 text-white font-semibold px-5 py-2 rounded-xl hover:bg-purple-700 transition">
+        Cuci Sekarang
+      </a>
+    </div>
+
+    <!-- Koper -->
+    <div class="bg-white rounded-3xl shadow-md hover:shadow-xl transform hover:scale-105 transition p-6 flex flex-col justify-between text-center" data-aos="fade-up" data-aos-delay="600">
+      <div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Koper</h4>
+        <p class="text-purple-600 font-extrabold text-2xl mb-2">Rp75.000</p>
+        <p class="text-gray-500 text-sm mb-6">Pembersihan koper menyeluruh agar kembali siap digunakan.</p>
+      </div>
+      <a href="https://wa.me/6281321219799?text=Halo%20saya%20ingin%20mencuci%20Koper"
+         target="_blank"
+         class="mt-auto inline-block bg-purple-600 text-white font-semibold px-5 py-2 rounded-xl hover:bg-purple-700 transition">
+        Cuci Sekarang
+      </a>
+    </div>
+
+  </div>
+</div>
+
+
+</section>
+
+<!-- Link Swiper CSS -->
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+/>
+
+<section id="promo" class="py-16 sm:py-20 md:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-5 text-center">
+
+    <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-extrabold mb-12 sm:mb-16"
+        data-aos="fade-up"
+        data-aos-duration="900">
+      Promo Menarik untuk Kamu
+    </h2>
+
+    <!-- Swiper Slider -->
+    <div class="swiper mySwiper"
+         data-aos="zoom-in"
+         data-aos-duration="1000"
+         data-aos-delay="100">
+         
+      <div class="swiper-wrapper">
+
+        <!-- Slide Template -->
+        <div class="swiper-slide" data-aos="fade-up" data-aos-duration="900">
+          <div class="bg-[#FFF4E6] text-gray-900 rounded-3xl p-8 shadow-xl flex flex-col items-center justify-between hover:scale-105 hover:shadow-2xl transition" style="height: 400px;">
+            
+            <div class="mb-4">
+              <img src="https://img.icons8.com/color/96/000000/loyalty-card.png" alt="Promo Icon" class="mx-auto w-16 h-16"/>
+            </div>
+
+            <div class="flex flex-col items-center justify-center animate-slideUp">
+              <h3 class="text-3xl sm:text-4xl font-bold text-[#D97706] mb-2">PROMO LOYALTI</h3>
+              <p class="text-4xl sm:text-5xl font-extrabold mt-2">10X CUCI</p>
+              <p class="text-5xl sm:text-6xl font-extrabold text-green-600 mt-2">GRATIS 1X</p>
+            </div>
+
+            <button class="mt-4 bg-[#2563EB] text-white px-8 py-3 rounded-full font-bold hover:bg-[#1D4ED8] transition">
+              Klaim Sekarang
+            </button>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide" data-aos="fade-up" data-aos-duration="900" data-aos-delay="50">
+          <div class="bg-[#E0F2FF] text-gray-900 rounded-3xl p-8 shadow-xl flex flex-col items-center justify-between hover:scale-105 hover:shadow-2xl transition" style="height: 400px;">
+            <div class="mb-4">
+              <img src="https://img.icons8.com/color/96/000000/delivery.png" alt="Delivery Icon" class="mx-auto w-16 h-16"/>
+            </div>
+            <div class="flex flex-col items-center justify-center animate-slideUp">
+              <h3 class="text-3xl sm:text-4xl font-bold text-[#0B3D91] mb-2">ANTAR JEMPUT GRATIS</h3>
+              <p class="text-lg sm:text-xl mt-2">Area Jabodetabek</p>
+            </div>
+            <button class="mt-4 bg-[#22C55E] text-white px-8 py-3 rounded-full font-bold hover:bg-[#16A34A] transition">
+              Cuci Sekarang
+            </button>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide" data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">
+          <div class="bg-[#F0FDF4] text-gray-900 rounded-3xl p-8 shadow-xl flex flex-col items-center justify-between hover:scale-105 hover:shadow-2xl transition" style="height: 400px;">
+            <div class="mb-4">
+              <img src="https://img.icons8.com/color/96/000000/box.png" alt="Package Icon" class="mx-auto w-16 h-16"/>
+            </div>
+            <div class="flex flex-col items-center justify-center animate-slideUp">
+              <h3 class="text-3xl sm:text-4xl font-bold text-[#15803D] mb-2">PAKET SPESIAL</h3>
+              <p class="text-lg sm:text-xl mt-2">Cuci + Setrika + Lipat</p>
+              <p class="text-xl sm:text-2xl mt-1 font-semibold">Harga Spesial</p>
+            </div>
+            <button class="mt-4 bg-[#2563EB] text-white px-8 py-3 rounded-full font-bold hover:bg-[#1D4ED8] transition">
+              Cuci Sekarang
+            </button>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="swiper-slide" data-aos="fade-up" data-aos-duration="900" data-aos-delay="150">
+          <div class="bg-[#FEF3C7] text-gray-900 rounded-3xl p-8 shadow-xl flex flex-col items-center justify-between hover:scale-105 hover:shadow-2xl transition" style="height: 400px;">
+            <div class="mb-4">
+              <img src="https://img.icons8.com/color/96/000000/share.png" alt="Referral Icon" class="mx-auto w-16 h-16"/>
+            </div>
+            <div class="flex flex-col items-center justify-center animate-slideUp">
+              <h3 class="text-3xl sm:text-4xl font-bold text-[#B45309] mb-2">REFERRAL BONUS</h3>
+              <p class="text-lg sm:text-xl mt-2">Ajak Teman</p>
+              <p class="text-xl sm:text-2xl mt-1 font-semibold">Dapat Diskon 20%</p>
+            </div>
+            <button class="mt-4 bg-[#16A34A] text-white px-8 py-3 rounded-full font-bold hover:bg-[#15803D] transition">
+              Ajak Sekarang
+            </button>
+          </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="swiper-slide" data-aos="fade-up" data-aos-duration="900" data-aos-delay="200">
+          <div class="bg-[#FCE7F3] text-gray-900 rounded-3xl p-8 shadow-xl flex flex-col items-center justify-between hover:scale-105 hover:shadow-2xl transition" style="height: 400px;">
+            <div class="mb-4">
+              <img src="https://img.icons8.com/color/96/000000/calendar.png" alt="Calendar Icon" class="mx-auto w-16 h-16"/>
+            </div>
+            <div class="flex flex-col items-center justify-center animate-slideUp">
+              <h3 class="text-3xl sm:text-4xl font-bold text-[#BE185D] mb-2">PROMO WEEKEND</h3>
+              <p class="text-lg sm:text-xl mt-2">Cuci Kiloan</p>
+              <p class="text-xl sm:text-2xl mt-1 font-semibold text-green-600">Rp5.500/kg</p>
+            </div>
+            <button class="mt-4 bg-[#2563EB] text-white px-8 py-3 rounded-full font-bold hover:bg-[#1D4ED8] transition">
+              Cuci Sekarang
+            </button>
+          </div>
+        </div>
+
+        <!-- Slide 6 -->
+        <div class="swiper-slide" data-aos="fade-up" data-aos-duration="900" data-aos-delay="250">
+          <div class="bg-[#ECFDF5] text-gray-900 rounded-3xl p-8 shadow-xl flex flex-col items-center justify-between hover:scale-105 hover:shadow-2xl transition" style="height: 400px;">
+            <div class="mb-4">
+              <img src="https://img.icons8.com/color/96/000000/stopwatch.png" alt="Speed Icon" class="mx-auto w-16 h-16"/>
+            </div>
+            <div class="flex flex-col items-center justify-center animate-slideUp">
+              <h3 class="text-3xl sm:text-4xl font-bold text-[#065F46] mb-2">CUCI CEPAT</h3>
+              <p class="text-4xl sm:text-5xl font-extrabold mt-2 text-blue-600">Rp10.000 / 8Kg</p>
+              <p class="text-lg sm:text-xl mt-1">1 Jam Selesai!</p>
+            </div>
+            <button class="mt-4 bg-[#22C55E] text-white px-8 py-3 rounded-full font-bold hover:bg-[#16A34A] transition">
+              Cuci Sekarang
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Pagination Dots -->
+      <div class="swiper-pagination mt-8" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200"></div>
+
+      <!-- Navigation Arrows -->
+      <div class="swiper-button-next" data-aos="fade-left" data-aos-duration="800"></div>
+      <div class="swiper-button-prev" data-aos="fade-right" data-aos-duration="800"></div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<script>
+  const swiper = new Swiper(".mySwiper", {
+    loop: true,
+    slidesPerView: 1,
+    spaceBetween: 30,
+    pagination: { el: ".swiper-pagination", clickable: true },
+    navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+    autoplay: { delay: 5000, disableOnInteraction: false },
+  });
+</script>
+
+
+<!-- Animasi Slide Up -->
+<style>
+@keyframes slideUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.animate-slideUp {
+  animation: slideUp 0.6s ease forwards;
+}
+</style>
+
+  <!-- Lokasi + Maps -->
+  <section id="lokasi" class="py-16 sm:py-20 md:py-24 gradient-orange text-white">
+    <div class="max-w-7xl mx-auto px-5">
+      <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-center mb-12 sm:mb-16" data-aos="fade-up">Lokasi Cabang Kami</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 md:gap-10">
+        <div class="bg-white p-5 sm:p-8 md:p-10 rounded-3xl shadow-xl" data-aos="fade-right">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1983.5050388590403!2d106.9169405387313!3d-6.129345331586546!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6a2006cd4349f3%3A0xc345a9333494fe73!2sGypsum%20Semper!5e0!3m2!1sen!2sid!4v1764917381284!5m2!1sen!2sid"
+                width="100%"
+                class="sm:h-72 md:h-96 rounded-xl shadow-md"
+                style="border:0;"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <p class="text-xl sm:text-2xl md:text-2xl font-bold mt-4 text-orange-500">Semper</p>
+        </div>
+        <div class="bg-white p-5 sm:p-8 md:p-10 rounded-3xl shadow-xl" data-aos="fade-down">
+            <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3967.130669681473!2d106.90974527573027!3d-6.113104859952134!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6a2190d49d7649%3A0x3e69230745e9180d!2sNeymar%20Laundry%20Self%20Service!5e0!3m2!1sen!2sid!4v1764916542367!5m2!1sen!2sid"
+            width="100%"
+            class="sm:h-72 md:h-96 rounded-xl shadow-md"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <p class="text-xl sm:text-2xl md:text-2xl font-bold mt-4 text-blue-600">Menteng</p>
+        </div>
+        <div class="bg-white p-5 sm:p-8 md:p-10 rounded-3xl shadow-xl" data-aos="fade-left">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3967.240563182719!2d106.93522967573008!3d-6.098267659818985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6a210037386eef%3A0xf1613df29d896f36!2sNeymar%20laundry!5e0!3m2!1sen!2sid!4v1764916470157!5m2!1sen!2sid"
+            width="100%"
+            class="sm:h-72 md:h-96 rounded-xl shadow-md"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <p class="text-xl sm:text-2xl md:text-2xl font-bold mt-4 text-blue-600">Kalibaru</p>
+        </div>
+        <div class="bg-white p-5 sm:p-8 md:p-10 rounded-3xl shadow-xl" data-aos="fade-right">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.901381197852!2d106.9095277!3d-6.1158479!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6a1ff58985037d%3A0x4a537d617cc90c35!2sNEYMAR%20LAUNDRY!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid"
+            width="100%"
+            height="300"
+            class="sm:h-72 md:h-96 rounded-xl shadow-md"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+        <p class="text-xl sm:text-2xl md:text-2xl font-bold mt-4 text-blue-600">Semangka</p>
+        </div>
+        <div class="bg-white p-5 sm:p-8 md:p-10 rounded-3xl shadow-xl" data-aos="fade-up" data-aos-delay="200">
+            <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.779379718162!2d106.86405217573082!3d-6.160295260377872!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5098d1499fd%3A0x20f7275682cb7b7e!2sNEYMAR%20LAUNDRY!5e0!3m2!1sen!2sid!4v1764916694474!5m2!1sen!2sid"
+            width="100%"
+            class="sm:h-72 md:h-96 rounded-xl shadow-md"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <p class="text-xl sm:text-2xl md:text-2xl font-bold mt-4 text-blue-600">Sumur Batu</p>
+        </div>
+        <div class="bg-white p-5 sm:p-8 md:p-10 rounded-3xl shadow-xl" data-aos="fade-left">
+            <iframe 
+            src="https://www.google.com/maps?q=-6.155029,106.987537&hl=en&z=15&output=embed" 
+            width="100%"
+            class="sm:h-72 md:h-96 rounded-xl shadow-md"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <p class="text-xl sm:text-2xl md:text-2xl font-bold mt-4 text-blue-600">Kampung Bogor</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gradient-to-t from-blue-600 to-blue-400 text-gray-100 pt-10 pb-6 text-center">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 justify-items-center">
+
+    <!-- Kolom 1: Brand & Kontak -->
+    <div data-aos="fade-up" data-aos-delay="0">
+      <h3 class="text-2xl font-bold text-white mb-4 inline-block px-3 py-1 bg-white/10 rounded-full">
+        Neymar Laundry
+      </h3>
+      <p class="text-white mb-5 leading-relaxed">
+        Modern Laundry Experience – Kebersihan premium dengan harga tetap bersahabat. Mesin canggih, hasil lebih bersih, wangi lebih segar, dan kering lebih maksimal.
+      </p>
+      <ul class="space-y-2 text-white">
+        <li>📍 Jakarta, Indonesia</li>
+        <li>📞 <a href="https://wa.me/6281321219799" target="_blank" class="hover:text-gray-100">0813-2121-9799</a></li>
+        <li>✉️ <a href="mailto:info@neymarlaundry.com" class="hover:text-gray-100">info@neymarlaundry.com</a></li>
+      </ul>
+    </div>
+
+    <!-- Kolom 2: Jam Operasional -->
+    <div data-aos="fade-up" data-aos-delay="200">
+      <h4 class="text-lg font-semibold text-white mb-4 inline-block px-3 py-1 bg-white/10 rounded-full">
+        Jam Operasional
+      </h4>
+      <ul class="space-y-2 text-white">
+        <li>Senin - Jumat: 06.00 - 23.00</li>
+        <li>Sabtu: 06.00 - 22.00</li>
+        <li>Minggu: 07.00 - 22.00</li>
+      </ul>
+    </div>
+
+    <!-- Kolom 3: Sosial Media -->
+    <div data-aos="fade-up" data-aos-delay="400">
+      <h4 class="text-lg font-semibold text-white mb-4 inline-block px-3 py-1 bg-white/10 rounded-full">
+        Ikuti Kami
+      </h4>
+      <ul class="flex justify-center space-x-4">
+        <li>
+          <a href="#" class="inline-flex items-center justify-center border border-white rounded-full p-2 transition bg-white/20 hover:scale-110 hover:bg-white/50" target="_blank">
+            <img src="https://img.icons8.com/color/48/000000/instagram-new.png" alt="Instagram" class="w-6 h-6"/>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="inline-flex items-center justify-center border border-white rounded-full p-2 transition bg-white/20 hover:scale-110 hover:bg-white/50" target="_blank">
+            <img src="https://img.icons8.com/color/48/000000/facebook-new.png" alt="Facebook" class="w-6 h-6"/>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="inline-flex items-center justify-center border border-white rounded-full p-2 transition bg-white/20 hover:scale-110 hover:bg-white/50" target="_blank">
+            <img src="https://img.icons8.com/color/48/000000/tiktok.png" alt="TikTok" class="w-6 h-6"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="mt-12 border-t border-white/30 pt-6 text-gray-300 text-sm">
+    © 2025 Neymar Laundry — All Rights Reserved. | Design by 
+    <a href="https://www.instagram.com/ndreproduction" target="_blank" class="hover:text-orange-500 font-semibold">
+      NDRE Production
+    </a>
+  </div>
+</footer>
+
+
+
+
+
+
+  <!-- Animasi -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: false });
+  </script>
+</body>
+</html>
